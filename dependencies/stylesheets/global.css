@@ -1,0 +1,63 @@
+@import url("globalvars.css");
+
+body {
+  margin-top: 0;
+  margin-bottom: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  background-color: var(--accent1);
+
+  margin: 0;
+  padding-left: 1.5vw;
+  padding-top: 0.3vh;
+  padding-bottom: 0.3vh;
+  font-size: 2.3vh;
+
+  color: #333;
+  font-weight: bold;
+}
+
+#navLogoContainer {
+  display: flex;
+  place-items: center; /* Centers both items horizontally and vertically */
+}
+
+.logo,
+#legLogo {
+  grid-area: 1 / 1; /* Places both elements in the exact same grid cell */
+  margin: 0;
+  line-height: 1;
+}
+
+.logo {
+  font-family: "Graduate", sans-serif;
+  text-transform: uppercase;
+  /* letter-spacing: 0.3em; */
+
+  z-index: 10000;
+}
+
+#legLogo {
+  font-family: "Meie Script", cursive;
+  font-size: 2em;
+  font-weight: bold;
+
+  color: white;
+  margin-top: 0.1em;
+  margin-bottom: 0;
+  margin-left: -0.3em;
+  z-index: 100;
+}
+
+main {
+  flex: 1;
+}

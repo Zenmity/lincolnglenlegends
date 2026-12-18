@@ -59,8 +59,7 @@
 /* Courier Prime */
 @font-face {
   font-family: "Courier Prime";
-  src: url("../fonts/Courier_Prime/CourierPrime-Regular.ttf")
-    format("truetype");
+  src: url("../fonts/Courier_Prime/CourierPrime-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -82,8 +81,7 @@
 }
 @font-face {
   font-family: "Courier Prime";
-  src: url("../fonts/Courier_Prime/CourierPrime-Italic.ttf")
-    format("truetype");
+  src: url("../fonts/Courier_Prime/CourierPrime-Italic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -194,8 +192,7 @@
 }
 @font-face {
   font-family: "PT Sans Caption";
-  src: url("../fonts/PT_Sans_Caption/PTSansCaption-Bold.ttf")
-    format("truetype");
+  src: url("../fonts/PT_Sans_Caption/PTSansCaption-Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -205,8 +202,7 @@
 /* Rouge Script */
 @font-face {
   font-family: "Rouge Script";
-  src: url("../fonts/Rouge_Script/RougeScript-Regular.ttf")
-    format("truetype");
+  src: url("../fonts/Rouge_Script/RougeScript-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -245,8 +241,47 @@
 /* Petit Formal Script */
 @font-face {
   font-family: "Petit Formal Script";
-  src: url("../fonts/Petit_Formal_Script/PetitFormalScript-Regular.ttf") format("truetype");
+  src: url("../fonts/Petit_Formal_Script/PetitFormalScript-Regular.ttf")
+    format("truetype");
   font-weight: 400;
   font-style: normal;
-  font-display:swap;
+  font-display: swap;
+}
+
+/* Graduate */
+@font-face {
+  font-family: "Graduate";
+  src: url("../fonts/Graduate/Graduate-Regular.ttf") format("truetype");
+  font-weight: 400;
+  style: normal;
+  font-display: swap;
+}
+
+/* Meie Script */
+@font-face {
+  font-family: "Meie Script";
+  src: url("../fonts/Meie_Script/MeieScript-Regular.ttf") format("truetype");
+  font-weight: 400;
+  style: normal;
+  font-display: swap;
+}
+
+/* Imperial Script */
+@font-face {
+  font-family: "Imperial Script";
+  src: url("../fonts/Imperial_Script/ImperialScript-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+  style: normal;
+  font-display: swap;
+}
+
+/* Luxurious Script */
+@font-face {
+  font-family: "Luxurious Script";
+  src: url("../fonts/Luxurious_Script/LuxuriousScript-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+  style: normal;
+  font-display: swap;
 }
